@@ -11,9 +11,3 @@
 - 🧠 AI & Agentic Development: Claude, Claude Code, ChatGPT, Codex, Microsoft Copilot
 - 🔌 AI Extensibility: MCP, Agent Skills, Plugins, Context Engineering
 - ⚙️ Engineering Practices: CI/CD, Version Control, Code Review, Automated Testing
-
-### Connect
-
-- Founder of [Bulldog Analytics](https://bulldog-analytics.com)
-- [LinkedIn](https://www.linkedin.com/in/jacobmbennett/)
-- [Email](mailto:jacob@bulldog-analytics.com)
