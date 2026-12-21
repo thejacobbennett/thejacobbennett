@@ -3,7 +3,7 @@
 - 💡 I build trusted data foundations, interactive analytical applications, and scalable self-service solutions.
 - 🤖 Interested in the intersection of data literacy, conversational analytics, and AI-assisted development.
 
-### Technical Focus
+### Technical Focus & Interests
 
 - 📊 Data & Analytics: Microsoft Fabric, Power BI, Semantic Modeling
 - 💻 Languages: SQL, DAX, Power Query (M), Python, C#
