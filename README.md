@@ -3,6 +3,21 @@
 - I build trusted data foundations, interactive analytical applications, and scalable self-service solutions.
 - Interested in the intersection of data literacy, conversational analytics, and AI-assisted development.
 
+### How I approach analytics
+
+Build analytical solutions that are useful, understandable, and defensible—not just technically impressive. A result should make its business purpose, data source, assumptions, exclusions, reproduction steps and sensitivity clear. I apply those same principles to AI-assisted engineering: explicit context, bounded access, validation and human review.
+
+### Selected work
+
+- [Enterprise Analytics Playbook](https://github.com/thejacobbennett/enterprise-analytics-playbook) — practical enterprise analytics principles, architecture, technical patterns, and [a reproducible finance case](https://github.com/thejacobbennett/enterprise-analytics-playbook/blob/main/reference-implementations/finance-model/defensibility-case.md).
+- [Finance Insights](https://github.com/thejacobbennett/finance-insights-reporting) — financial reporting with source definitions, recorded synthetic data, and an independent sensitivity exercise.
+- [Data Enablement Portal](https://github.com/thejacobbennett/data-enablement-portal) — fictional model ownership, lineage, definitions, and measure-level analytical evidence.
+- [Reporting Studio](https://github.com/thejacobbennett/reporting-studio) — reusable Power BI templates, automated metadata checks and a separate evidence-based analytical review.
+
+These public applications use fictional or synthetic data. They demonstrate design and engineering patterns; they are not production deployments or evidence of live model/security certification.
+
+I also build personal applications: [Bible Exploration](https://github.com/thejacobbennett/bible-exploration-app), [Fabric DP-600 Companion](https://github.com/thejacobbennett/fabric-dp600-companion), and [Family Rhythms](https://github.com/thejacobbennett/family-rhythm-app).
+
 ### Technical Focus & Interests
 
 - Data & Analytics: Microsoft Fabric, Power BI, Semantic Modeling, Snowflake
