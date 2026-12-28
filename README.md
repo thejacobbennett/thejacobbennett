@@ -3,10 +3,6 @@
 - I build trusted data foundations, interactive analytical applications, and scalable self-service solutions.
 - Interested in the intersection of data literacy, conversational analytics, and AI-assisted development.
 
-### How I approach analytics
-
-Build analytical solutions that are useful, understandable, and defensible—not just technically impressive. A result should make its business purpose, data source, assumptions, exclusions, reproduction steps and sensitivity clear. I apply those same principles to AI-assisted engineering: explicit context, bounded access, validation and human review.
-
 ### Selected work
 
 - [Enterprise Analytics Playbook](https://github.com/thejacobbennett/enterprise-analytics-playbook) — practical enterprise analytics principles, architecture, technical patterns, and [a reproducible finance case](https://github.com/thejacobbennett/enterprise-analytics-playbook/blob/main/reference-implementations/finance-model/defensibility-case.md).
