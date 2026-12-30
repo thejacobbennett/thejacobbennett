@@ -12,7 +12,7 @@
 
 These public applications use fictional or synthetic data. They demonstrate design and engineering patterns; they are not production deployments or evidence of live model/security certification.
 
-I also build personal applications: [Bible Exploration](https://github.com/thejacobbennett/bible-exploration-app), [Fabric DP-600 Companion](https://github.com/thejacobbennett/fabric-dp600-companion), and [Family Rhythms](https://github.com/thejacobbennett/family-rhythm-app).
+I also build personal applications: [Bible Exploration](https://github.com/thejacobbennett/bible-exploration-app), [Fabric DP-600 Companion](https://github.com/thejacobbennett/fabric-dp600-companion), [Family Rhythms](https://github.com/thejacobbennett/family-rhythm-app), and [Household Finance](https://github.com/thejacobbennett/personal-finance-app) — a mobile-friendly personal finance app for spending analysis, budget targets, and savings goals ([live demo](https://thejacobbennett.github.io/personal-finance-app/?demo=1&experience=household)).
 
 ### Technical Focus & Interests
 
