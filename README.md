@@ -9,10 +9,16 @@
 - [Finance Insights](https://github.com/thejacobbennett/finance-insights-reporting) — financial reporting with source definitions, recorded synthetic data, and an independent sensitivity exercise.
 - [Data Enablement Portal](https://github.com/thejacobbennett/data-enablement-portal) — fictional model ownership, lineage, definitions, and measure-level analytical evidence.
 - [Reporting Studio](https://github.com/thejacobbennett/reporting-studio) — reusable Power BI templates, automated metadata checks and a separate evidence-based analytical review.
+- [Fabric DP-600 Companion](https://github.com/thejacobbennett/fabric-dp600-companion) — Microsoft Fabric news, a guided DP-600 study plan, and a searchable reference linked to Microsoft Learn.
 
 These public applications use fictional or synthetic data. They demonstrate design and engineering patterns; they are not production deployments or evidence of live model/security certification.
 
-I also build personal applications: [Bible Exploration](https://github.com/thejacobbennett/bible-exploration-app), [Fabric DP-600 Companion](https://github.com/thejacobbennett/fabric-dp600-companion), [Family Rhythms](https://github.com/thejacobbennett/family-rhythm-app), [Formstead](https://github.com/thejacobbennett/personal-fitness-app) (interactive personal fitness app), and [Household Finance](https://github.com/thejacobbennett/personal-finance-app) — a mobile-friendly personal finance app for spending analysis, budget targets, and savings goals ([live demo](https://thejacobbennett.github.io/personal-finance-app/?demo=1&experience=household)).
+### Personal applications
+
+- [Bible Exploration](https://github.com/thejacobbennett/bible-exploration-app) — guided Bible study with maps, a timeline, and comparisons across 15 Christian traditions.
+- [Family Rhythms](https://github.com/thejacobbennett/family-rhythm-app) — shared calendars, family routines, meal planning, and messaging.
+- [Formstead](https://github.com/thejacobbennett/personal-fitness-app) — interactive personal fitness app.
+- [Household Finance](https://github.com/thejacobbennett/personal-finance-app) — a mobile-friendly personal finance app for spending analysis, budget targets, and savings goals ([live demo](https://thejacobbennett.github.io/personal-finance-app/?demo=1&experience=household)).
 
 ### Technical Focus & Interests
 
