@@ -11,7 +11,7 @@
 - [Reporting Studio](https://github.com/thejacobbennett/reporting-studio) — reusable Power BI templates, automated metadata checks and a separate evidence-based analytical review.
 - [Fabric DP-600 Companion](https://github.com/thejacobbennett/fabric-dp600-companion) — Microsoft Fabric news, a guided DP-600 study plan, and a searchable reference linked to Microsoft Learn.
 
-### Selected personal
+### Selected personal work
 
 - [Bible Exploration](https://github.com/thejacobbennett/bible-exploration-app) — guided Bible study with maps, a timeline, and comparisons across 15 Christian traditions.
 - [Family Rhythms](https://github.com/thejacobbennett/family-rhythm-app) — shared calendars, family routines, meal planning, and messaging.
