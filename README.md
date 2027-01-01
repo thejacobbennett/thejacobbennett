@@ -15,7 +15,7 @@
 
 - [Bible Exploration](https://github.com/thejacobbennett/bible-exploration-app) — guided Bible study with maps, a timeline, and comparisons across 15 Christian traditions.
 - [Family Rhythms](https://github.com/thejacobbennett/family-rhythm-app) — shared calendars, family routines, meal planning, and messaging.
-- [Formstead](https://github.com/thejacobbennett/personal-fitness-app) — interactive personal fitness app ([private live preview](https://2694519cff788191a805ef9568ec85d9--3000--preview.chatgpt.site/)).
+- [Formstead](https://github.com/thejacobbennett/personal-fitness-app) — interactive personal fitness app ([live app](https://thejacobbennett.github.io/personal-fitness-app/)).
 - [Household Finance](https://github.com/thejacobbennett/personal-finance-app) — a mobile-friendly personal finance app for spending analysis, budget targets, and savings goals ([live demo](https://thejacobbennett.github.io/personal-finance-app/?demo=1&experience=household)).
 
 These public applications use fictional or synthetic data. They demonstrate design and engineering patterns; they are not production deployments or evidence of live model/security certification.
